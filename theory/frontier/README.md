@@ -53,7 +53,7 @@
 
 > 上方保留人工导读与主题分组。本节列出本目录内全部 Git 已追踪 Markdown 文件，包含综述与索引，不含 README。按文件路径排序。
 
-**共 116 份文档。**
+**共 119 份文档。**
 
 - [3DROID：可渲染 3D Gaussian 機器人數據集與逐場景可靠性度量 (3DROID: A Renderable 3D Gaussian Dataset with Measured Per-Scene Reliability)](./3droid_a_renderable_3d_gaussian_dataset_with_measured_per_sc_dissection.md)
 - [生物物理線蟲神經環路作為視覺魯棒機器人操作的「任務無關動力學核心」 (A Biophysically Detailed C. elegans Circuit as a Task-Agnostic Dynamical Core for Visually Robust Robot Manipulation)](./a_biophysically_detailed_c_elegans_circuit_as_a_task_agnosti_dissection.md)
@@ -80,6 +80,7 @@
 - [DEFLECT：用时间反事实偏好学习训练抗延迟的异步 VLA](./deflect_temporal_counterfactual_preference_learning_for_dela_dissection.md)
 - [Déjà Vu：具身智能的经验反馈学习框架 (Dejavu: Towards Experience Feedback Learning for Embodied Intelligence)](./dejavu_towards_experience_feedback_learning_for_embodied_int_dissection.md)
 - [DeltaWAM：以 Delta Token 為單位的變更中心世界動作模型 (DeltaWAM: Change-Centric Visual Foresight via Delta Tokens for an Efficient World-Action Model)](./deltawam_change_centric_visual_foresight_via_delta_tokens_fo_dissection.md)
+- [DemoFoundry：用 Coding Agent 与生成式渲染合成照片级真实机器人数据（DemoFoundry: Toward Scalable Photorealistic Robot Data with Coding Agents and Generative Rendering）](./demofoundry_toward_scalable_photorealistic_robot_data_with_c_dissection.md)
 - [DetAug：面向零样本避障的「障碍盲」轨迹增强 (Obstacle-Blind Trajectory Augmentation for Zero-shot Obstacle Avoidance)](./detaug_obstacle_blind_trajectory_augmentation_for_zero_shot_dissection.md)
 - [第一人称视频语言模型能否同时捕捉手部和物体中心线索？(Do Egocentric Video-Language Models Capture Both Hand- and Object-Centric Cues?)](./do_egocentric_video_language_models_capture_both_hand_and_ob_dissection.md)
 - [DRIFT：用残差流适配器解码 VLM 的连续输出 (DRIFT: A Residual Flow Adapter for Decoding Continuous Outputs in Vision-Language Models)](./drift_a_residual_flow_adapter_for_decoding_continuous_output_dissection.md)
@@ -111,6 +112,7 @@
 - [手物交互多视角联合生成：HarmoHOI (Harmonizing Appearance and 3D Motion for Multi-view Hand-Object Interaction Synthesis)](./harmohoi_harmonizing_appearance_and_3d_motion_for_multi_view_dissection.md)
 - [基于轨迹分割的人类高效大规模机器人后训练框架 (HELP: Human-Efficient Large-Scale Robot Post-Training with Rollout Segmentation)](./help_human_efficient_large_scale_robot_post_training_with_ro_dissection.md)
 - [HexaShell：用薄封装探测 VLM 编码 Agent 作为机器人编码 Agent 的上限 (HexaShell: A Thin Harness for Exploring the Limits of VLM Agents as Robot Coding Agents)](./hexashell_a_thin_harness_for_exploring_the_limits_of_vlm_age_dissection.md)
+- [HoloBrain-0.5：标准化 URDF 与双动作头的跨本体 VLA (HoloBrain-0.5 Technical Report)](./holobrain_05_technical_report_dissection.md)
 - [人即人形：从主客体人类视频中零样本学习人形机器人控制 (Human-as-Humanoid: Enabling Zero-Shot Humanoid Learning from Ego-Exo Human Videos with Human-Aligned Embodiments)](./human_as_humanoid_enabling_zero_shot_humanoid_learning_from_dissection.md)
 - [HumanEgo：用几分钟人类第一视角视频零样本学出机器人操作策略 (HumanEgo: Zero-Shot Robot Learning from Minutes of Human Egocentric Videos)](./humanego_zero_shot_robot_learning_from_minutes_of_human_egoc_dissection.md)
 - [IGen: 从开放世界图像可扩展生成机器人学习数据 (IGen: Scalable Data Generation for Robot Learning from Open-World Images)](./igen_scalable_data_generation_for_robot_learning_from_open_w_dissection.md)
@@ -140,6 +142,7 @@
 - [以预言强化动作策略 (Reinforcing Action Policies by Prophesying)](./reinforcing_action_policies_by_prophesying_dissection.md)
 - [REKI：把记忆注册进 VLA（REKI: Registering Knowledge in VLAs）](./reki_registering_knowledge_in_vlas_dissection.md)
 - [RoboACE：机器人自改进的对抗式协同进化 (RoboACE: Adversarial Co-Evolution for Robot Self-Improvement)](./roboace_adversarial_co_evolution_for_robot_self_improvement_dissection.md)
+- [RoboAda：在测试时让冻结机器人策略适配“看不见的物理” (RoboAda: Adapting Frozen Robot Policies at Test Time to Physics They Cannot See)](./roboada_adapting_frozen_robot_policies_at_test_time_to_physi_dissection.md)
 - [RoboArchitect：自动设计带持久记忆的机器人 Agent Harness（RoboArchitect: Automating the Design of Robotic Agents with Persistent Memory）](./roboarchitect_automating_the_design_of_robotic_agents_with_p_dissection.md)
 - [RoboCousin：构建你自己的双臂操作仿真游乐场 (RoboCousin: Build Your Own Simulation Playground for Robust Bimanual Robotic Manipulation)](./robocousin_build_your_own_simulation_playground_for_robust_b_dissection.md)
 - [RoboEvo²：harness 与策略协同演化的递归式机器人自我改进（RoboEvo²: Recursive Robot Self-Improvement via Harness–Policy Co-Evolution）](./roboevo2_recursive_robot_self_improvement_via_harness_policy_dissection.md)
