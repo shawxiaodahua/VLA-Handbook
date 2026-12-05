@@ -53,11 +53,12 @@
 
 > 上方保留人工导读与主题分组。本节列出本目录内全部 Git 已追踪 Markdown 文件，包含综述与索引，不含 README。按文件路径排序。
 
-**共 119 份文档。**
+**共 122 份文档。**
 
 - [3DROID：可渲染 3D Gaussian 機器人數據集與逐場景可靠性度量 (3DROID: A Renderable 3D Gaussian Dataset with Measured Per-Scene Reliability)](./3droid_a_renderable_3d_gaussian_dataset_with_measured_per_sc_dissection.md)
 - [生物物理線蟲神經環路作為視覺魯棒機器人操作的「任務無關動力學核心」 (A Biophysically Detailed C. elegans Circuit as a Task-Agnostic Dynamical Core for Visually Robust Robot Manipulation)](./a_biophysically_detailed_c_elegans_circuit_as_a_task_agnosti_dissection.md)
 - [面向工业机器人的延迟感知视觉运动策略学习框架 (A Latency-Aware Framework for Visuomotor Policy Learning on Industrial Robots)](./a_latency_aware_framework_for_visuomotor_policy_learning_on_dissection.md)
+- [Agentic Hill Climbing：把 Agent 算力花在「改策略」上，而不是「控机器人」 (Agentic Hill Climbing: Test-Time Policy Optimization for Robot Learning)](./agentic_hill_climbing_test_time_policy_optimization_for_robo_dissection.md)
 - [AntiGrounding：把「可执行轨迹」当作视觉提示，让 VLM 选动作 (AntiGrounding: Executable Robot Trajectories as Visual Prompts for VLM-Guided Manipulation)](./antigrounding_executable_robot_trajectories_as_visual_prompt_dissection.md)
 - [异步机器人策略：把 VLM 慢推理与高频动作专家解耦 (Asynchronous Robot Policies)](./asynchronous_robot_policies_dissection.md)
 - [AutoResearch：把 AI Agent 变成“小型研究组织”的最小实验框架 (AutoResearch: A Minimal Autonomous Research Org on a Single GPU)](./autoresearch_agentic_research_org_single_gpu_llm_training_2026.md)
@@ -116,6 +117,7 @@
 - [人即人形：从主客体人类视频中零样本学习人形机器人控制 (Human-as-Humanoid: Enabling Zero-Shot Humanoid Learning from Ego-Exo Human Videos with Human-Aligned Embodiments)](./human_as_humanoid_enabling_zero_shot_humanoid_learning_from_dissection.md)
 - [HumanEgo：用几分钟人类第一视角视频零样本学出机器人操作策略 (HumanEgo: Zero-Shot Robot Learning from Minutes of Human Egocentric Videos)](./humanego_zero_shot_robot_learning_from_minutes_of_human_egoc_dissection.md)
 - [IGen: 从开放世界图像可扩展生成机器人学习数据 (IGen: Scalable Data Generation for Robot Learning from Open-World Images)](./igen_scalable_data_generation_for_robot_learning_from_open_w_dissection.md)
+- [模仿策略的失败发生在接触之间：从目标能力反推数据需求 (Imitation Policies Fail Between Contacts: From Target Capability to Data Requirements)](./imitation_policies_fail_between_contacts_from_target_capabil_dissection.md)
 - [生成式科学智能的“开源越线”模型：IntelliFold 2 (IntelliFold 2: Surpassing AlphaFold 3 via Architectural Refinement and Structural Consistency)](./intellifold_2_surpassing_alphafold3_structural_consistency_2026.md)
 - [Jim Fan 2025 机器人年度总结：三条硬教训（硬件 / 评测 / 路线）](./jim_fan_2025_robotics_lessons.md)
 - [Ken Goldberg：在 AI 时代重估传统机器人学 —— 数据质量、基础设施与“GOFE”回归](./ken_goldberg_data_quality_infrastructure.md)
@@ -167,6 +169,7 @@
 - [Vision-Language-Delta-Action：把紧凑 Delta 作为可操作的状态转移接口 (Vision-Language-Delta-Action: Learning Compact Deltas as Actionable Transition Interfaces for Robotic Manipulation)](./vision_language_delta_action_learning_compact_deltas_as_acti_dissection.md)
 - [显式动作空间接地：让预训练 VLM 原生成为机械臂动作模型 (VLMs are Native Action Models: Unleashing the Manipulation Capabilities of VLMs with Explicit Action-Space Grounding)](./vlms_are_native_action_models_unleashing_the_manipulation_ca_dissection.md)
 - [什么在何时重要？诊断与改进视觉运动模仿策略中的条件视觉定位 (What Matters, When? Diagnosing and Improving Conditional Visual Grounding in Visuomotor Imitation Policies)](./what_matters_when_diagnosing_and_improving_conditional_visua_dissection.md)
+- [具身策略该记住什么？面向非马尔可夫机器人控制的策略充分记忆](./what_should_an_embodied_policy_model_remember_learning_polic_dissection.md)
 - [当视觉压过语言：VLA 反事实失败的评测与缓解 (When Vision Overrides Language: Evaluating and Mitigating Counterfactual Failures in VLAs)](./when_vision_overrides_language_evaluating_and_mitigating_cou_dissection.md)
 - [为什么动作分块能提升行为克隆的性能？(Why Does Action Chunking Improve Behavioral Cloning Performance in Robotic Control?)](./why_does_action_chunking_improve_behavioral_cloning_performa_dissection.md)
 - [Workspace Models：用顯著性監督把 VLM 記憶「攤銷」進一個輕量 token (Workspace Models: Lightweight Robotic Memory via Saliency-Driven Supervision)](./workspace_models_lightweight_robotic_memory_via_saliency_dri_dissection.md)
