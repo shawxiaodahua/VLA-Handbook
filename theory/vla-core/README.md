@@ -114,7 +114,7 @@
 
 > 上方保留人工导读与主题分组。本节列出本目录内全部 Git 已追踪 Markdown 文件，包含综述与索引，不含 README。按文件路径排序。
 
-**共 209 份文档。**
+**共 211 份文档。**
 
 - [2D 还是 3D：谁主导 VLA 模型中的显著性？—— 三阶段 Token 剪枝框架与模态显著性感知 (2D or 3D: Who Governs Salience in VLA Models? -- Tri-Stage Token Pruning Framework with Modality Salience Awareness)](./2d_or_3d_who_governs_salience_in_vla_models_tri_stage_token_dissection.md)
 - [3DThinkVLA：通过3D思维引导协同训练赋予VLA模型隐式3D空间推理能力 (3DThinkVLA: Endowing Vision-Language-Action Models with Latent 3D Priors via 3D-Thinking-Guided Co-training)](./3dthinkvla_endowing_vision_language_action_models_with_laten_dissection.md)
@@ -142,6 +142,7 @@
 - [CLARE: VLA 持续学习通过适配器路由与扩展 (Continual Learning for Vision-Language-Action Models via Autonomous Adapter Routing and Expansion)](./clare_continual_learning_for_vision_language_action_models_v_dissection.md)
 - [把末端执行器「隐身」：Cloak 用几何遮挡实现零样本跨本体操作 (Cloak: Zero-Shot Cross-Embodiment Manipulation by Masking the End-Effector from the VLA)](./cloak_zero_shot_cross_embodiment_manipulation_by_masking_the_dissection.md)
 - [关闭人形 VLA 的闭环：持久化 3D 对象令牌用于可验证的移动操作 (Closing the Loop in Humanoid VLA: Persistent 3D Object Tokens for Verifiable Loco-Manipulation)](./closing_the_loop_in_humanoid_vla_persistent_3d_object_tokens_dissection.md)
+- [CLOSURE-VLA：用窄视觉状态换取高效机器人策略 (CLOSURE-VLA: Narrow Visual States for Efficient Robot Policies)](./closure_vla_narrow_visual_states_for_efficient_robot_policie_dissection.md)
 - [通过对象中心与几何接地提升杂乱环境下的 VLA 鲁棒性 (Clutter-Robust Vision-Language-Action Models through Object-Centric and Geometry Grounding)](./clutter_robust_vision_language_action_models_through_object_dissection.md)
 - [CoFreeVLA：短时域无碰撞双臂操作通过VLA与风险估计 (CoFreeVLA: Short-Horizon Collision-Free Dual-Arm Manipulation via Vision-Language-Action Model and Risk Estimation)](./cofreevla_short_horizon_collision_free_dual_arm_manipulation_dissection.md)
 - [CogVLA：认知对齐的视觉-语言-动作模型 (CogVLA: Cognition-Aligned Vision-Language-Action Model via Instruction-Driven Routing &amp; Sparsification)](./cogvla_cognition_aligned_vision_language_action_model_via_in_dissection.md)
@@ -217,6 +218,7 @@
 - [用运行时反馈自进化失败银行：让 VLA 安全约束"学进"策略里 (Learning from Runtime Feedback through Failure-Bank Self-Evolution for Vision-Language-Action Models)](./learning_from_runtime_feedback_through_failure_bank_self_evo_dissection.md)
 - [学习语义原子技能用于多任务机器人操作 (Learning Semantic Atomic Skills for Multi-Task Robotic Manipulation)](./learning_semantic_atomic_skills_for_multi_task_robotic_manip_dissection.md)
 - [从视觉语言模型学习结构化机器人策略 via 合成神经符号监督 (Learning Structured Robot Policies from Vision-Language Models via Synthetic Neuro-Symbolic Supervision)](./learning_structured_robot_policies_from_vision_language_mode_dissection.md)
+- [统一训练 VLA 与第一人称视频的任务完成度学习（Learning Task Completion: Unified Training for VLA and Egocentric Video）](./learning_task_completion_unified_training_for_vla_and_egocen_dissection.md)
 - [通过自适应视觉 Token 缓存加速 VLA 模型 (Learning to Accelerate Vision-Language-Action Models through Adaptive Visual Token Caching)](./learning_to_accelerate_vision_language_action_models_through_dissection.md)
 - [LIBERO-PRO: 超越死记硬背的 VLA 鲁棒与公平评估 (LIBERO-PRO: Towards Robust and Fair Evaluation of Vision-Language-Action Models Beyond Memorization)](./libero_pro_towards_robust_and_fair_evaluation_of_vision_lang_dissection.md)
 - [Lift3D-VLA：将 VLA 模型提升至 3D 几何与动力学感知操作 (Lift3D-VLA: Lifting VLA Models to 3D Geometry and Dynamics-Aware Manipulation)](./lift3d_vla_lifting_vla_models_to_3d_geometry_and_dynamics_aw_dissection.md)
