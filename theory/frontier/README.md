@@ -53,7 +53,7 @@
 
 > 上方保留人工导读与主题分组。本节列出本目录内全部 Git 已追踪 Markdown 文件，包含综述与索引，不含 README。按文件路径排序。
 
-**共 129 份文档。**
+**共 132 份文档。**
 
 - [3DROID：可渲染 3D Gaussian 機器人數據集與逐場景可靠性度量 (3DROID: A Renderable 3D Gaussian Dataset with Measured Per-Scene Reliability)](./3droid_a_renderable_3d_gaussian_dataset_with_measured_per_sc_dissection.md)
 - [生物物理線蟲神經環路作為視覺魯棒機器人操作的「任務無關動力學核心」 (A Biophysically Detailed C. elegans Circuit as a Task-Agnostic Dynamical Core for Visually Robust Robot Manipulation)](./a_biophysically_detailed_c_elegans_circuit_as_a_task_agnosti_dissection.md)
@@ -126,6 +126,7 @@
 - [Ken Goldberg：在 AI 时代重估传统机器人学 —— 数据质量、基础设施与“GOFE”回归](./ken_goldberg_data_quality_infrastructure.md)
 - [LaGEA：语言引导的具身智能体用于机器人操作 (Language Guided Embodied Agents for Robotic Manipulation)](./lagea_language_guided_embodied_agents_for_robotic_manipulati_dissection.md)
 - [从非机器人合成数据中学习机器人行为先验 (Learning Robot Behavior Priors from Non-Robotic Synthetic Data)](./learning_robot_behavior_priors_from_non_robotic_synthetic_da_dissection.md)
+- [Lento 1.0：以最小完备接口解锁实时通用机器人使用智能体 (Lento 1.0: Unlocking Real-time Generalist Robot-Use Agents via Minimal-Complete Interfaces)](./lento_10_unlocking_real_time_generalist_robot_use_agents_via_dissection.md)
 - [LIFD：以锚定扩散构建 3D 感知场景记忆的操作策略 (LIFD: Anchored Diffusion for 3D-Aware Scene Memory in Robotic Manipulation)](./lifd_anchored_diffusion_for_3d_aware_scene_memory_in_robotic_dissection.md)
 - [LiteReality-Agent：把 3D 重建变成一个「写代码」的 Agentic 系统 (LiteReality-Agent: An Agentic System for Interactable 3D Indoor Scene Reconstruction)](./litereality_agent_an_agentic_system_for_interactable_3d_indo_dissection.md)
 - [通过聚焦池化实现视觉运动策略的局部视觉特征聚合 (Localized Visual Feature Aggregation via Focus Pooling for Visuomotor Policies)](./localized_visual_feature_aggregation_via_focus_pooling_for_v_dissection.md)
@@ -149,6 +150,7 @@
 - [Recova：代理引導的自主機器人操作失敗恢復 (Recova: Agent-Guided Failure Recovery for Autonomous Robotic Manipulation)](./recova_agent_guided_failure_recovery_for_autonomous_robotic_dissection.md)
 - [以预言强化动作策略 (Reinforcing Action Policies by Prophesying)](./reinforcing_action_policies_by_prophesying_dissection.md)
 - [REKI：把记忆注册进 VLA（REKI: Registering Knowledge in VLAs）](./reki_registering_knowledge_in_vlas_dissection.md)
+- [冻结流 VLA 的残差速度引导：在示教覆盖之外适配 (Residual Velocity Steering: Adapting Frozen Flow VLAs Beyond Demonstrations)](./residual_velocity_steering_adapting_frozen_flow_vlas_beyond_dissection.md)
 - [RoboACE：机器人自改进的对抗式协同进化 (RoboACE: Adversarial Co-Evolution for Robot Self-Improvement)](./roboace_adversarial_co_evolution_for_robot_self_improvement_dissection.md)
 - [RoboAda：在测试时让冻结机器人策略适配“看不见的物理” (RoboAda: Adapting Frozen Robot Policies at Test Time to Physics They Cannot See)](./roboada_adapting_frozen_robot_policies_at_test_time_to_physi_dissection.md)
 - [RoboArchitect：自动设计带持久记忆的机器人 Agent Harness（RoboArchitect: Automating the Design of Robotic Agents with Persistent Memory）](./roboarchitect_automating_the_design_of_robotic_agents_with_p_dissection.md)
@@ -174,6 +176,7 @@
 - [从野生第一视角视频学导航 VLA：VEGA 的几何轨迹监督 (VEGA: Learning Navigation VLAs from In-the-Wild Egocentric Video with Geometric Trajectory Supervision)](./vega_learning_navigation_vlas_from_in_the_wild_egocentric_vi_dissection.md)
 - [从视频到形式化规范：Video2STL 如何把「看会的动作」变成可训练的信号 (Video2STL: Grounding VLM-Generated Temporal Specifications for Robot Learning)](./video2stl_grounding_vlm_generated_temporal_specifications_fo_dissection.md)
 - [Vision-Language-Delta-Action：把紧凑 Delta 作为可操作的状态转移接口 (Vision-Language-Delta-Action: Learning Compact Deltas as Actionable Transition Interfaces for Robotic Manipulation)](./vision_language_delta_action_learning_compact_deltas_as_acti_dissection.md)
+- [视觉思维动作模型：把视频基础模型落地为可泛化机器人操作 (Visual Thought Action Model: Grounding Video Foundation Models for Generalizable Robot Manipulation)](./visual_thought_action_model_grounding_video_foundation_model_dissection.md)
 - [显式动作空间接地：让预训练 VLM 原生成为机械臂动作模型 (VLMs are Native Action Models: Unleashing the Manipulation Capabilities of VLMs with Explicit Action-Space Grounding)](./vlms_are_native_action_models_unleashing_the_manipulation_ca_dissection.md)
 - [什么在何时重要？诊断与改进视觉运动模仿策略中的条件视觉定位 (What Matters, When? Diagnosing and Improving Conditional Visual Grounding in Visuomotor Imitation Policies)](./what_matters_when_diagnosing_and_improving_conditional_visua_dissection.md)
 - [具身策略该记住什么？面向非马尔可夫机器人控制的策略充分记忆](./what_should_an_embodied_policy_model_remember_learning_polic_dissection.md)
