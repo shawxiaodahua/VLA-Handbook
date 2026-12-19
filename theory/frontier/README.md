@@ -53,7 +53,7 @@
 
 > 上方保留人工导读与主题分组。本节列出本目录内全部 Git 已追踪 Markdown 文件，包含综述与索引，不含 README。按文件路径排序。
 
-**共 135 份文档。**
+**共 138 份文档。**
 
 - [3DROID：可渲染 3D Gaussian 機器人數據集與逐場景可靠性度量 (3DROID: A Renderable 3D Gaussian Dataset with Measured Per-Scene Reliability)](./3droid_a_renderable_3d_gaussian_dataset_with_measured_per_sc_dissection.md)
 - [生物物理線蟲神經環路作為視覺魯棒機器人操作的「任務無關動力學核心」 (A Biophysically Detailed C. elegans Circuit as a Task-Agnostic Dynamical Core for Visually Robust Robot Manipulation)](./a_biophysically_detailed_c_elegans_circuit_as_a_task_agnosti_dissection.md)
@@ -84,11 +84,13 @@
 - [DeltaWAM：以 Delta Token 為單位的變更中心世界動作模型 (DeltaWAM: Change-Centric Visual Foresight via Delta Tokens for an Efficient World-Action Model)](./deltawam_change_centric_visual_foresight_via_delta_tokens_fo_dissection.md)
 - [DemoFoundry：用 Coding Agent 与生成式渲染合成照片级真实机器人数据（DemoFoundry: Toward Scalable Photorealistic Robot Data with Coding Agents and Generative Rendering）](./demofoundry_toward_scalable_photorealistic_robot_data_with_c_dissection.md)
 - [DetAug：面向零样本避障的「障碍盲」轨迹增强 (Obstacle-Blind Trajectory Augmentation for Zero-shot Obstacle Avoidance)](./detaug_obstacle_blind_trajectory_augmentation_for_zero_shot_dissection.md)
+- [DirectAct：动作专家可以不迭代去噪直接预测动作块 (DirectAct: Action Experts Can Just Predict the Action Chunk without Denoising)](./directact_action_experts_can_just_predict_the_action_chunk_w_dissection.md)
 - [第一人称视频语言模型能否同时捕捉手部和物体中心线索？(Do Egocentric Video-Language Models Capture Both Hand- and Object-Centric Cues?)](./do_egocentric_video_language_models_capture_both_hand_and_ob_dissection.md)
 - [DRIFT：用残差流适配器解码 VLM 的连续输出 (DRIFT: A Residual Flow Adapter for Decoding Continuous Outputs in Vision-Language Models)](./drift_a_residual_flow_adapter_for_decoding_continuous_output_dissection.md)
 - [DuoMind：以語義通訊實現分散式多機器人協調 (DuoMind: Enabling Distributed Multi-Robot Coordination with Semantic Communication)](./duomind_enabling_distributed_multi_robot_coordination_with_s_dissection.md)
 - [Ego4Gen：把几何接地运动 token 当作世界-动作接口（Ego4Gen: Generating Geometry-Grounded Motion Tokens as a World-Action Interface）](./ego4gen_generating_geometry_grounded_motion_tokens_as_a_worl_dissection.md)
 - [Ego Guidance：用无动作人类 egocentric 视频增强机器人策略学习 (Ego Guidance: Enhancing Robot Policy Learning with Action-Free Human Egocentric Videos)](./ego_guidance_enhancing_robot_policy_learning_with_action_fre_dissection.md)
+- [EgoCraft：把第一人称人类经验转成机器人技能的配方 (EgoCraft: A Recipe for Turning Human Experience into Robot Skills)](./egocraft_a_recipe_for_turning_human_experience_into_robot_sk_dissection.md)
 - [自我中心人类演示直迁人形全身协调技能 (EgoHumanoid-V2: Human-to-Humanoid Transfer of Coordinated Whole-Body Skills for Loco-Manipulation)](./egohumanoid_v2_human_to_humanoid_transfer_of_coordinated_who_dissection.md)
 - [EgoSpeedUp：把人类操作节奏迁移给机器人策略 (EgoSpeedUp: Transferring Human Manipulation Tempo to Robot Policies)](./egospeedup_transferring_human_manipulation_tempo_to_robot_po_dissection.md)
 - [Embodied First Exam：把 coding agent 放进物理约束下的机器人考场 (Embodied First Exam)](./embodied_first_exam_dissection.md)
@@ -183,6 +185,7 @@
 - [显式动作空间接地：让预训练 VLM 原生成为机械臂动作模型 (VLMs are Native Action Models: Unleashing the Manipulation Capabilities of VLMs with Explicit Action-Space Grounding)](./vlms_are_native_action_models_unleashing_the_manipulation_ca_dissection.md)
 - [什么在何时重要？诊断与改进视觉运动模仿策略中的条件视觉定位 (What Matters, When? Diagnosing and Improving Conditional Visual Grounding in Visuomotor Imitation Policies)](./what_matters_when_diagnosing_and_improving_conditional_visua_dissection.md)
 - [具身策略该记住什么？面向非马尔可夫机器人控制的策略充分记忆](./what_should_an_embodied_policy_model_remember_learning_polic_dissection.md)
+- [可观测性估计驱动的机器人示教数据筛选 (What Your Policy Cannot See: Robot Data Curation via Observability Estimation)](./what_your_policy_cannot_see_robot_data_curation_via_observab_dissection.md)
 - [当视觉压过语言：VLA 反事实失败的评测与缓解 (When Vision Overrides Language: Evaluating and Mitigating Counterfactual Failures in VLAs)](./when_vision_overrides_language_evaluating_and_mitigating_cou_dissection.md)
 - [为什么动作分块能提升行为克隆的性能？(Why Does Action Chunking Improve Behavioral Cloning Performance in Robotic Control?)](./why_does_action_chunking_improve_behavioral_cloning_performa_dissection.md)
 - [Workspace Models：用顯著性監督把 VLM 記憶「攤銷」進一個輕量 token (Workspace Models: Lightweight Robotic Memory via Saliency-Driven Supervision)](./workspace_models_lightweight_robotic_memory_via_saliency_dri_dissection.md)
