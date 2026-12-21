@@ -53,7 +53,7 @@
 
 > 上方保留人工导读与主题分组。本节列出本目录内全部 Git 已追踪 Markdown 文件，包含综述与索引，不含 README。按文件路径排序。
 
-**共 140 份文档。**
+**共 143 份文档。**
 
 - [3DROID：可渲染 3D Gaussian 機器人數據集與逐場景可靠性度量 (3DROID: A Renderable 3D Gaussian Dataset with Measured Per-Scene Reliability)](./3droid_a_renderable_3d_gaussian_dataset_with_measured_per_sc_dissection.md)
 - [生物物理線蟲神經環路作為視覺魯棒機器人操作的「任務無關動力學核心」 (A Biophysically Detailed C. elegans Circuit as a Task-Agnostic Dynamical Core for Visually Robust Robot Manipulation)](./a_biophysically_detailed_c_elegans_circuit_as_a_task_agnosti_dissection.md)
@@ -125,6 +125,7 @@
 - [HumanEgo：用几分钟人类第一视角视频零样本学出机器人操作策略 (HumanEgo: Zero-Shot Robot Learning from Minutes of Human Egocentric Videos)](./humanego_zero_shot_robot_learning_from_minutes_of_human_egoc_dissection.md)
 - [IGen: 从开放世界图像可扩展生成机器人学习数据 (IGen: Scalable Data Generation for Robot Learning from Open-World Images)](./igen_scalable_data_generation_for_robot_learning_from_open_w_dissection.md)
 - [模仿策略的失败发生在接触之间：从目标能力反推数据需求 (Imitation Policies Fail Between Contacts: From Target Capability to Data Requirements)](./imitation_policies_fail_between_contacts_from_target_capabil_dissection.md)
+- [测试时对比流：让通用策略的动作跟上它已经看见的目标 (Improving Generalist Policies via Contrastive Flow at Test-Time)](./improving_generalist_policies_via_contrastive_flow_at_test_t_dissection.md)
 - [生成式科学智能的“开源越线”模型：IntelliFold 2 (IntelliFold 2: Surpassing AlphaFold 3 via Architectural Refinement and Structural Consistency)](./intellifold_2_surpassing_alphafold3_structural_consistency_2026.md)
 - [Jim Fan 2025 机器人年度总结：三条硬教训（硬件 / 评测 / 路线）](./jim_fan_2025_robotics_lessons.md)
 - [Ken Goldberg：在 AI 时代重估传统机器人学 —— 数据质量、基础设施与“GOFE”回归](./ken_goldberg_data_quality_infrastructure.md)
@@ -154,6 +155,7 @@
 - [PyRUA-Coder 1.0：用代码承载动作、用残差上下文替代思维链 (PyRUA-Coder 1.0: Towards a Real-Time Open-World Robot-Use Agent)](./pyrua_coder_10_towards_a_real_time_open_world_robot_use_agen_dissection.md)
 - [R2S-Eval：基于 VLM 偏好评估的真实到仿真校准机器人评测框架 (R2S-Eval: Robot Evaluation with Real-to-Sim Calibration via Vision-Language Models)](./r2s_eval_robot_evaluation_with_real_to_sim_calibration_via_v_dissection.md)
 - [Recova：代理引導的自主機器人操作失敗恢復 (Recova: Agent-Guided Failure Recovery for Autonomous Robotic Manipulation)](./recova_agent_guided_failure_recovery_for_autonomous_robotic_dissection.md)
+- [拒答不会可靠泛化：当多模态模型被具身化 (Refusal Does Not Reliably Generalize When Models Are Embodied)](./refusal_does_not_reliably_generalize_when_models_are_embodie_dissection.md)
 - [以预言强化动作策略 (Reinforcing Action Policies by Prophesying)](./reinforcing_action_policies_by_prophesying_dissection.md)
 - [REKI：把记忆注册进 VLA（REKI: Registering Knowledge in VLAs）](./reki_registering_knowledge_in_vlas_dissection.md)
 - [冻结流 VLA 的残差速度引导：在示教覆盖之外适配 (Residual Velocity Steering: Adapting Frozen Flow VLAs Beyond Demonstrations)](./residual_velocity_steering_adapting_frozen_flow_vlas_beyond_dissection.md)
@@ -168,6 +170,7 @@
 - [动作专家该不该训练 VLM？动作 Token 监督与梯度路由 (Should the Action Expert Train the VLM? Action-Token Supervision and Gradient Routing in Mixture-of-Transformer VLAs)](./should_the_action_expert_train_the_vlm_action_token_supervis_dissection.md)
 - [SlotVLA：用物体-关系槽位替代稠密 Token 的机器人操作表征 (SlotVLA: Towards Modeling of Object-Relation Representations in Robotic Manipulation)](./slotvla_towards_modeling_of_object_relation_representations_dissection.md)
 - [SpatialVAM: 空间感知多视图视频扩散作为数据高效的机器人策略 (Spatial-Aware Multi-View Video Diffusion as a Data-Efficient Robot Policy)](./spatialvamspatial_aware_multi_view_video_diffusion_as_a_data_dissection.md)
+- [ST-ICL：从单条示教做时空 In-Context 学习 (ST-ICL: Spatiotemporal In-Context Learning from Demonstrations for Robotic Manipulation)](./st_icl_spatiotemporal_in_context_learning_from_demonstration_dissection.md)
 - [StaMo：从紧凑状态表示无监督学习可泛化机器人运动 / StaMo: Unsupervised Learning of Generalizable Robot Motion from Compact State Representation](./stamo_unsupervised_learning_of_generalizable_robot_motion_fr_dissection.md)
 - [砍掉皮层也能“打架求偶”：皮层下才是行为与状态调控的主战场（Ann Kennedy 对谈要点）](./subcortical_control_knobs_neuropeptides_temporality.md)
 - [精密 System 0 如何放大 System 2：SuperServo 论文拆解 (SuperServo: How Can Precise System 0 Empower System 2 for Robotics?)](./superservo_how_can_precise_system_0_empower_system_2_for_rob_dissection.md)
