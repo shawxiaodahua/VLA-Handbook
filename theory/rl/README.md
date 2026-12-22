@@ -71,7 +71,7 @@
 
 > 上方保留人工导读与主题分组。本节列出本目录内全部 Git 已追踪 Markdown 文件，包含综述与索引，不含 README。按文件路径排序。
 
-**共 48 份文档。**
+**共 50 份文档。**
 
 - [AlphaNIST：从二值任务奖励中涌现的装配技能 (AlphaNIST: Emergent Assembly Skills from Binary Task Rewards)](./alphanist_emergent_assembly_skills_from_binary_task_rewards_dissection.md)
 - [超越示教：面向 VLA 的强化学习仿真—真实协同训练 (Beyond Imitation: Reinforcement Learning-Based Sim-Real Co-Training for VLA Models)](./beyond_imitation_reinforcement_learning_based_sim_real_co_tr_dissection.md)
@@ -91,6 +91,7 @@
 - [多种成功路径：面向 VLA 泛化的多样性驱动 RL 微调 (Many Ways to Succeed: Diversity-Driven RL Fine-Tuning for VLA Generalization)](./many_ways_to_succeed_diversity_driven_rl_fine_tuning_for_vla_dissection.md)
 - [MPCoT：奖励引导多路径潜在推理实现 VLA 测试时扩展 (MPCoT: Reward-Guided Multi-Path Latent Reasoning for Test-Time Scalable Vision-Language-Action)](./mpcot_reward_guided_multi_path_latent_reasoning_for_test_tim_dissection.md)
 - [即时 VLA 自适应 via 测试时强化学习 (On-the-Fly VLA Adaptation via Test-Time Reinforcement Learning)](./on_the_fly_vla_adaptation_via_test_time_reinforcement_learni_dissection.md)
+- [一个优势，多个去噪步：Flow-VLA 强化学习中的信用分配 (One Advantage, Many Denoising Steps: Credit Assignment in Flow-VLA Reinforcement Learning)](./one_advantage_many_denoising_steps_credit_assignment_in_flow_dissection.md)
 - [Outcome-Balanced PPO 与策略诱导流校正：面向 Flow-based VLA 的在线 RL 后训练 (Outcome-Balanced PPO and Policy-Induced Flow Rectification for Flow-Based VLA Policies)](./outcome_balanced_ppo_and_policy_induced_flow_rectification_f_dissection.md)
 - [π\*0.6 / RECAP：披着 RL 外衣的 Supervised Learning？——从 Offline RL 的“监督化”到 VLA Post-training 的新范式](./pi0_6_recap_rl_as_supervised_learning.md)
 - [$\\pi$-StepNFT：更宽探索空间需要更细粒度步级监督 (Wider Space Needs Finer Steps in Online RL for Flow-based VLAs)](./pi_stepnft_wider_space_needs_finer_steps_in_online_rl_for_fl_dissection.md)
@@ -115,6 +116,7 @@
 - [TEMPO：语义-动作解耦的 RL 后训练框架 (TEMPO: Semantic-Action Decoupled RL Post-Training for Vision-Language-Action Models)](./tempo_semantic_action_decoupled_rl_post_training_for_vision_dissection.md)
 - [用 VLM 词元概率做零样本机器人奖励 (TOPReward: Token Probabilities as Hidden Zero-Shot Rewards for Robotics)](./topreward_token_probabilities_as_hidden_zero_shot_rewards_fo_dissection.md)
 - [U2O RL：用无监督离线技能预训练替代“任务奖励离线预训练” (Unsupervised-to-Online Reinforcement Learning, 2024)](./unsupervised_to_online_reinforcement_learning_u2o_2024.md)
+- [视觉语言奖励模型把“差一点成功”误判为成功 (Vision–Language Reward Models Confuse Near-Misses with Successes in Robot Manipulation)](./vision_language_reward_models_confuse_near_misses_with_succe_dissection.md)
 - [VLA-OPD：用反向 KL 桥接 SFT 与 RL 的 VLA 后训练范式 (VLA-OPD: Bridging Offline SFT and Online RL for Vision-Language-Action Models via On-Policy Distillation)](./vla_opd_bridging_offline_sft_and_online_rl_for_vision_langua_dissection.md)
 - [VLA+RL 实战教程：架构、算法与工具链 (Practical VLA+RL Guide)](./vla_rl_practical_guide.md)
 - [VLA-Stem：用强化学习给 VLA 加轻量安全机制（VLA-Stem: A Lightweight Safety Mechanism for Vision-Language-Action Models via Reinforcement Learning）](./vla_stem_a_lightweight_safety_mechanism_for_vision_language_dissection.md)

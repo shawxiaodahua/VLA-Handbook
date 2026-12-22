@@ -53,7 +53,7 @@
 
 > 上方保留人工导读与主题分组。本节列出本目录内全部 Git 已追踪 Markdown 文件，包含综述与索引，不含 README。按文件路径排序。
 
-**共 143 份文档。**
+**共 145 份文档。**
 
 - [3DROID：可渲染 3D Gaussian 機器人數據集與逐場景可靠性度量 (3DROID: A Renderable 3D Gaussian Dataset with Measured Per-Scene Reliability)](./3droid_a_renderable_3d_gaussian_dataset_with_measured_per_sc_dissection.md)
 - [生物物理線蟲神經環路作為視覺魯棒機器人操作的「任務無關動力學核心」 (A Biophysically Detailed C. elegans Circuit as a Task-Agnostic Dynamical Core for Visually Robust Robot Manipulation)](./a_biophysically_detailed_c_elegans_circuit_as_a_task_agnosti_dissection.md)
@@ -68,6 +68,7 @@
 - [超越视角泛化：多视角演示为机器人操作提供了什么，以及如何合成它们 (Beyond Viewpoint Generalization: What Multi-View Demonstrations Offer and How to Synthesize Them for Robot Manipulation?)](./beyond_viewpoint_generalization_what_multi_view_demonstratio_dissection.md)
 - [BURGER：用“具身绘画”给 VLA 泛化能力做压力测试 (BURGER: Benchmarking and Understanding Robotic Generalization via Embodied dRawing)](./burger_benchmarking_and_understanding_robotic_generalization_dissection.md)
 - [让 LLM 直接改机器人策略权重：词法 grounding 的稀疏修复 (Can LLMs Debug Robots by Editing Their Weights?)](./can_llms_debug_robots_by_editing_their_weights_dissection.md)
+- [CHARM：通用机器人策略的“能力到危害”泛化基准 (CHARM: Benchmarking Capability-to-Harm Generalization in Generalist Robot Policies)](./charm_benchmarking_capability_to_harm_generalization_in_gene_dissection.md)
 - [经典 GNN 仍然很强：节点分类基线再评估 (Classic GNNs are Strong Baselines for Node Classification)](./classic_gnns_strong_baselines_node_classification_2024.md)
 - [Claude Code Memory 系統 → VLA 機器人記憶：跨領域架構遷移分析](./claude_code_memory_architecture_applied_to_vla_2026.md)
 - [部署中协同演化机器人编排器与策略 (Co-Evolving Robot Orchestrators and Policies through Deployment)](./co_evolving_robot_orchestrators_and_policies_through_deploym_dissection.md)
@@ -136,6 +137,7 @@
 - [LiteReality-Agent：把 3D 重建变成一个「写代码」的 Agentic 系统 (LiteReality-Agent: An Agentic System for Interactable 3D Indoor Scene Reconstruction)](./litereality_agent_an_agentic_system_for_interactable_3d_indo_dissection.md)
 - [通过聚焦池化实现视觉运动策略的局部视觉特征聚合 (Localized Visual Feature Aggregation via Focus Pooling for Visuomotor Policies)](./localized_visual_feature_aggregation_via_focus_pooling_for_v_dissection.md)
 - [Loss 下降、机器人却拿错碗：具身先验让编码 Agent 做终身机器人学习 (Loss Goes Down, the Robot Picks the Wrong Bowl: Embodied Priors Make Coding Agents Lifelong Robot Learners)](./loss_goes_down_the_robot_picks_the_wrong_bowl_embodied_prior_dissection.md)
+- [ManiCycle：用权重编辑闭合策略自改进循环 (ManiCycle: Closing the Loop on Policy Self-Improvement with Weight Editing)](./manicycle_closing_the_loop_on_policy_self_improvement_with_w_dissection.md)
 - [把历史写进权重：流式视频的长期记忆内化 (Memory as Weights: Internalizing Long-Term History for Streaming Videos)](./memory_as_weights_internalizing_long_term_history_for_stream_dissection.md)
 - [前史记忆：人形 Loco-Manipulation 的对象事件关键帧记忆 (Memory before Goal: Role of Pre-History Memory for Humanoid Loco-Manipulation)](./memory_before_goal_role_of_pre_history_memory_for_humanoid_l_dissection.md)
 - [免整理记忆：为机器人策略学习多流潜在记忆 (Memory Without Curation: Learning Multi-Stream Latent Memory for Robot Policies)](./memory_without_curation_learning_multi_stream_latent_memory_dissection.md)
