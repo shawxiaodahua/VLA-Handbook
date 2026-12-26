@@ -53,7 +53,7 @@
 
 > 上方保留人工导读与主题分组。本节列出本目录内全部 Git 已追踪 Markdown 文件，包含综述与索引，不含 README。按文件路径排序。
 
-**共 149 份文档。**
+**共 154 份文档。**
 
 - [3DROID：可渲染 3D Gaussian 機器人數據集與逐場景可靠性度量 (3DROID: A Renderable 3D Gaussian Dataset with Measured Per-Scene Reliability)](./3droid_a_renderable_3d_gaussian_dataset_with_measured_per_sc_dissection.md)
 - [生物物理線蟲神經環路作為視覺魯棒機器人操作的「任務無關動力學核心」 (A Biophysically Detailed C. elegans Circuit as a Task-Agnostic Dynamical Core for Visually Robust Robot Manipulation)](./a_biophysically_detailed_c_elegans_circuit_as_a_task_agnosti_dissection.md)
@@ -99,6 +99,7 @@
 - [从视觉运动轨迹中涌现符号结构：ENAP 论文精读 (Emergent Neural Automaton Policies)](./emergent_neural_automaton_policies_learning_symbolic_structu_dissection.md)
 - [人工三元智能：生物启发的物理 AI 传感器优先架构 (Artificial Tripartite Intelligence: A Bio-Inspired, Sensor-First Architecture for Physical AI)](./emerging_ideas_artificial_tripartite_intelligence_a_bio_insp_dissection.md)
 - [ENPIRE：真实世界中的具身智能体策略自进化 (ENPIRE: Agentic Robot Policy Self-Improvement in the Real World)](./enpire_agentic_robot_policy_self_improvement_in_the_real_wor_dissection.md)
+- [η0 与 OpenETA：仿真交互如何涌现 robot use 能力 (η0: On the Emergence of Robot Use Capabilities in Agentic Models)](./eta0_on_the_emergence_of_robot_use_capabilities_in_agentic_m_dissection.md)
 - [证据引导的反事实学习：长尾机器人策略的头部动作偏置诊断与缓解 (Evidence-Guided Counterfactual Learning for Long-Tailed Robotic Policies)](./evidence_guided_counterfactual_learning_for_long_tailed_robo_dissection.md)
 - [EXSM：面向具身基础模型的编译式物理自模型框架 (EXSM: A Compiled Physical Self-Model Framework for Embodied Foundation Models)](./exsm_a_compiled_physical_self_model_framework_for_embodied_f_dissection.md)
 - [FailBench：VLM 判断机器人任务成败有多可靠？(FailBench: How Reliable are VLMs at Judging Robot Task Success?)](./failbench_how_reliable_are_vlms_at_judging_robot_task_succes_dissection.md)
@@ -114,6 +115,7 @@
 - [GAE：释放 VLM 的物理潜能，以通用动作专家解耦推理与执行 (Unleashing Physical Potential of VLM with Generalizable Action Expert)](./gae_unleashing_physical_potential_of_vlm_with_generalizable_dissection.md)
 - [门控记忆策略：上下文记忆与自适应 (Gated Memory Policy: In-Context Memorization and Adaptation)](./gated_memory_policy_in_context_memorization_and_adaptation_dissection.md)
 - [GIFT：通过动作导向的结构化监督引导中间特征训练 (Guided Intermediate Feature Training via Action-Oriented Structural Supervision for Robotic Manipulation)](./gift_guided_intermediate_feature_training_via_action_oriente_dissection.md)
+- [几何关系动作模型：GRAM 如何缓解视觉目标捷径 (GRAM: Geometric Relational Action Model for Robotic Manipulation)](./gram_geometric_relational_action_model_for_robotic_manipulat_dissection.md)
 - [以 3D Grounding 作为机器人基座：Grounded Action Model (Grounded Action Model: 3D Grounding as a Foundation for Robotics)](./grounded_action_model_3d_grounding_as_a_foundation_for_robot_dissection.md)
 - [GroundingPI：以视觉基元构建面向物理智能的 grounding 基础模型 (GroundingPI: A Grounding Foundation Model towards Physical Intelligence with Visual Primitives)](./groundingpi_a_grounding_foundation_model_towards_physical_in_dissection.md)
 - [GuidedAttention：可解释可纠正的视觉注意力，提升 OOD 鲁棒的模仿学习 (GuidedAttention: Interpretable and Correctable Visual Attention for OOD-Robust Robot Manipulation via Imitation Learning)](./guidedattention_interpretable_and_correctable_visual_attenti_dissection.md)
@@ -128,6 +130,7 @@
 - [模仿策略的失败发生在接触之间：从目标能力反推数据需求 (Imitation Policies Fail Between Contacts: From Target Capability to Data Requirements)](./imitation_policies_fail_between_contacts_from_target_capabil_dissection.md)
 - [测试时对比流：让通用策略的动作跟上它已经看见的目标 (Improving Generalist Policies via Contrastive Flow at Test-Time)](./improving_generalist_policies_via_contrastive_flow_at_test_t_dissection.md)
 - [生成式科学智能的“开源越线”模型：IntelliFold 2 (IntelliFold 2: Surpassing AlphaFold 3 via Architectural Refinement and Structural Consistency)](./intellifold_2_surpassing_alphafold3_structural_consistency_2026.md)
+- [JASPER：动作无条件未来预测与嵌入正则的端到端 WAM (JASPER: Joint Action–State Prediction with Embedding Regularization)](./jasper_joint_action_state_prediction_with_embedding_regulari_dissection.md)
 - [Jim Fan 2025 机器人年度总结：三条硬教训（硬件 / 评测 / 路线）](./jim_fan_2025_robotics_lessons.md)
 - [Ken Goldberg：在 AI 时代重估传统机器人学 —— 数据质量、基础设施与“GOFE”回归](./ken_goldberg_data_quality_infrastructure.md)
 - [LaGEA：语言引导的具身智能体用于机器人操作 (Language Guided Embodied Agents for Robotic Manipulation)](./lagea_language_guided_embodied_agents_for_robotic_manipulati_dissection.md)
@@ -157,6 +160,7 @@
 - [鸽子“自带导航”的硬核机制：内耳前庭系统的电流检测式磁感（2025 Science + Nature 新闻解读）](./pigeon_magnetoreception_vestibular_electrosense.md)
 - [PyRUA-Coder 1.0：用代码承载动作、用残差上下文替代思维链 (PyRUA-Coder 1.0: Towards a Real-Time Open-World Robot-Use Agent)](./pyrua_coder_10_towards_a_real_time_open_world_robot_use_agen_dissection.md)
 - [R2S-Eval：基于 VLM 偏好评估的真实到仿真校准机器人评测框架 (R2S-Eval: Robot Evaluation with Real-to-Sim Calibration via Vision-Language Models)](./r2s_eval_robot_evaluation_with_real_to_sim_calibration_via_v_dissection.md)
+- [R3M-WAM：反思端到端记忆监督的历史依赖机器人操作 (R3M-WAM: Rethinking End-to-End Memory Supervision for History-Dependent Robotic Manipulation)](./r3m_wam_rethinking_end_to_end_memory_supervision_for_history_dissection.md)
 - [Recova：代理引導的自主機器人操作失敗恢復 (Recova: Agent-Guided Failure Recovery for Autonomous Robotic Manipulation)](./recova_agent_guided_failure_recovery_for_autonomous_robotic_dissection.md)
 - [拒答不会可靠泛化：当多模态模型被具身化 (Refusal Does Not Reliably Generalize When Models Are Embodied)](./refusal_does_not_reliably_generalize_when_models_are_embodie_dissection.md)
 - [以预言强化动作策略 (Reinforcing Action Policies by Prophesying)](./reinforcing_action_policies_by_prophesying_dissection.md)
@@ -177,6 +181,7 @@
 - [SpatialVAM: 空间感知多视图视频扩散作为数据高效的机器人策略 (Spatial-Aware Multi-View Video Diffusion as a Data-Efficient Robot Policy)](./spatialvamspatial_aware_multi_view_video_diffusion_as_a_data_dissection.md)
 - [ST-ICL：从单条示教做时空 In-Context 学习 (ST-ICL: Spatiotemporal In-Context Learning from Demonstrations for Robotic Manipulation)](./st_icl_spatiotemporal_in_context_learning_from_demonstration_dissection.md)
 - [StaMo：从紧凑状态表示无监督学习可泛化机器人运动 / StaMo: Unsupervised Learning of Generalizable Robot Motion from Compact State Representation](./stamo_unsupervised_learning_of_generalizable_robot_motion_fr_dissection.md)
+- [SteerWBC：面向人形机器人的精确可操控全身控制 (SteerWBC: Precise and Steerable Whole-Body Control for Humanoids)](./steerwbc_precise_and_steerable_whole_body_control_for_humano_dissection.md)
 - [砍掉皮层也能“打架求偶”：皮层下才是行为与状态调控的主战场（Ann Kennedy 对谈要点）](./subcortical_control_knobs_neuropeptides_temporality.md)
 - [精密 System 0 如何放大 System 2：SuperServo 论文拆解 (SuperServo: How Can Precise System 0 Empower System 2 for Robotics?)](./superservo_how_can_precise_system_0_empower_system_2_for_rob_dissection.md)
 - [供给几何，只学执行：Screw Attention 零样本策略迁移拆解 (Supply Geometry, Learn Execution: Screw Attention for Zero-Shot Policy Transfer in Robot Manipulation)](./supply_geometry_learn_execution_screw_attention_for_zero_sho_dissection.md)
